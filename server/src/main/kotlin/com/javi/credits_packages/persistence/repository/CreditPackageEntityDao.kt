@@ -1,6 +1,6 @@
-package com.javi.credits.persistence.repository
+package com.javi.credits_packages.persistence.repository
 
-import com.javi.credits.persistence.entities.CreditPackageEntity
+import com.javi.credits_packages.persistence.entities.CreditPackageEntity
 import org.springframework.data.repository.kotlin.CoroutineCrudRepository
 import java.util.*
 

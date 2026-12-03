@@ -1,6 +1,6 @@
-package com.javi.credits.exceptions
+package com.javi.credits_packages.exceptions
 
-import com.javi.credits.models.CreditPackageCode
+import com.javi.credits_packages.models.CreditPackageCode
 
 
 class CreditPackageAlreadyExistsException(val code: CreditPackageCode) :

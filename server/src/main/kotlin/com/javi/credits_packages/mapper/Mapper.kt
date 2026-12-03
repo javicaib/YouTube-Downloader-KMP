@@ -1,8 +1,8 @@
-package com.javi.credits.mapper
+package com.javi.credits_packages.mapper
 
-import com.javi.credits.models.CreditPackage
-import com.javi.credits.models.CreditPackageCode
-import com.javi.credits.persistence.entities.CreditPackageEntity
+import com.javi.credits_packages.models.CreditPackage
+import com.javi.credits_packages.models.CreditPackageCode
+import com.javi.credits_packages.persistence.entities.CreditPackageEntity
 
 internal fun CreditPackage.toEntity() = CreditPackageEntity(
     id = null,

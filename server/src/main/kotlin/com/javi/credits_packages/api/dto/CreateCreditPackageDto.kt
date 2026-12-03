@@ -1,4 +1,4 @@
-package com.javi.credits.api.dto
+package com.javi.credits_packages.api.dto
 
 data class CreateCreditPackageDto(
     val code: String,

@@ -1,9 +1,10 @@
-package com.javi.credits.use_cases
+package com.javi.credits_packages.use_cases
 
-import com.javi.credits.exceptions.CreditPackageAlreadyExistsException
-import com.javi.credits.models.CreditPackage
-import com.javi.credits.models.CreditPackageCode
-import com.javi.credits.repository.CreditPackageRepository
+import com.javi.credits_packages.exceptions.CreditPackageAlreadyExistsException
+import com.javi.credits_packages.models.CreditPackage
+import com.javi.credits_packages.models.CreditPackageCode
+import com.javi.credits_packages.repository.CreditPackageRepository
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Test
 import kotlin.test.assertEquals
@@ -102,6 +103,18 @@ class CreateCreditPackageUseCaseTest {
             queriedCodes += code
             existsError?.let { throw it }
             return existsResult
+        }
+
+        override fun getAllCreditPackages(): Flow<CreditPackage> {
+            TODO("Not yet implemented")
+        }
+
+        override suspend fun updateCreditPackage(creditPackage: CreditPackage) {
+            TODO("Not yet implemented")
+        }
+
+        override suspend fun deleteCreditPackage(creditPackage: CreditPackage) {
+            TODO("Not yet implemented")
         }
     }
 }

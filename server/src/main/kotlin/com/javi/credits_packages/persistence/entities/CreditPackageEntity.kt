@@ -1,4 +1,4 @@
-package com.javi.credits.persistence.entities
+package com.javi.credits_packages.persistence.entities
 
 import org.springframework.data.annotation.Id
 import org.springframework.data.relational.core.mapping.Table

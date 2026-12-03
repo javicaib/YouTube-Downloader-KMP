@@ -1,4 +1,4 @@
-package com.javi.credits.models
+package com.javi.credits_packages.models
 
 
 @JvmInline

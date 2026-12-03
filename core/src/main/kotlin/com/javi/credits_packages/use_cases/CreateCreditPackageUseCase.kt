@@ -1,8 +1,8 @@
-package com.javi.credits.use_cases
+package com.javi.credits_packages.use_cases
 
-import com.javi.credits.exceptions.CreditPackageAlreadyExistsException
-import com.javi.credits.models.CreditPackage
-import com.javi.credits.repository.CreditPackageRepository
+import com.javi.credits_packages.exceptions.CreditPackageAlreadyExistsException
+import com.javi.credits_packages.models.CreditPackage
+import com.javi.credits_packages.repository.CreditPackageRepository
 
 class CreateCreditPackageUseCase(private val creditPackageRepository: CreditPackageRepository) {
     suspend operator fun invoke(creditPackage: CreditPackage) {
